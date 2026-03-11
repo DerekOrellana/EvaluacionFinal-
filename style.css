@@ -1,0 +1,36 @@
+body{
+font-family: Arial;
+background:#f2f2f2;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.container{
+background:rgb(35, 211, 255);
+padding:20px;
+width:320px;
+border-radius:8px;
+text-align:center;
+}
+
+input{
+width:85%;
+padding:8px;
+margin-bottom:10px;
+}
+
+button{
+background-color: rgb(162, 252, 71);
+width:100%;
+padding:8px;
+margin:4px 0;
+cursor:pointer;
+border-radius: 5px;
+}
+
+#output{
+margin-top:15px;
+font-weight:bold;
+}
